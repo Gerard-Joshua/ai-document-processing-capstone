@@ -1,0 +1,8 @@
+Customer name: Maya Patel
+Email: maya.patel@example.com
+Phone: 555-0101
+Product: Wireless headphones
+Complaint: The headphones stopped charging two weeks after delivery.
+Resolution provided: A replacement was approved and shipped.
+Case status: Resolved.
+Supporting information: Customer provided a photo of the charging port.

@@ -1,0 +1,8 @@
+Customer name: Alex Morgan
+Email: alex.morgan@example.com
+Phone: 819-2101
+Service: Home internet
+Complaint: The connection has dropped repeatedly over the last three days.
+Action taken: A support agent opened a technical investigation.
+Case status: Open, awaiting investigation.
+Escalation required: Yes, to the network support team.
